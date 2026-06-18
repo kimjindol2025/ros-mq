@@ -1,0 +1,4 @@
+*.log
+*.commit
+*.commit.tmp
+__pycache__/
